@@ -1,0 +1,14 @@
+{
+  "name": "gcloud-mcp-simple",
+  "version": "1.0.0",
+  "description": "Simple Google Cloud MCP Server",
+  "main": "simple-server.js",
+  "scripts": {
+    "start": "node simple-server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
+
+

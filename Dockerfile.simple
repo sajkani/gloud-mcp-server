@@ -1,0 +1,14 @@
+FROM node:20-slim
+
+WORKDIR /app
+
+COPY simple-server.js package-simple.json ./
+RUN mv package-simple.json package.json
+
+RUN npm install
+
+EXPOSE 8080
+
+CMD ["node", "simple-server.js"]
+
+

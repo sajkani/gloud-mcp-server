@@ -1,0 +1,12 @@
+{
+  "name": "gcloud-mcp-minimal",
+  "version": "1.0.0",
+  "description": "Minimal Google Cloud MCP Server",
+  "main": "minimal-mcp.js",
+  "scripts": {
+    "start": "node minimal-mcp.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
